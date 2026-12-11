@@ -1,6 +1,6 @@
 # kyc-risk-scoring
 
-[![CI](https://github.com/ara-avetisyan-git/kyc-risk-scoring/actions/workflows/ci.yml/badge.svg)](https://github.com/ara-avetisyan-git/kyc-risk-scoring/actions)
+[![CI](https://github.com/TectorAML/kyc-risk-scoring/actions/workflows/ci.yml/badge.svg)](https://github.com/TectorAML/kyc-risk-scoring/actions)
 
 A transparent, configurable **customer risk scoring** tool for KYC / CDD. Every score can be explained factor by factor,
 and the whole risk model lives in one YAML file that a compliance officer can read, challenge and change without touching code.
